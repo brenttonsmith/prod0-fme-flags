@@ -1,8 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
-  name: renamed-in-git-20261208201423
-  tags: []
-  description: gitx-g2u-20261208201513
+  name: PostmanTesting
+  description: conc-A 1796760618983
   trafficType: user
   rolloutStatus: External Beta
+  tags: []
   owners: []
