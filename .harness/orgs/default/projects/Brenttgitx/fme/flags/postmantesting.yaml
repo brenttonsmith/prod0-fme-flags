@@ -5,4 +5,4 @@ fmeResource:
   description: gitx-g2u-20261208201333
   trafficType: user
   rolloutStatus: External Beta
-  owners: []
+  owners: [{type: "user",id: "IXq51FJCSBKEoY311UFUIw"}]
