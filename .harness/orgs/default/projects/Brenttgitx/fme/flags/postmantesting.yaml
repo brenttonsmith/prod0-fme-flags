@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: viewer 1796750584475
+  description: conc-A 1796750587604
   trafficType: user
   rolloutStatus: External Beta
   tags: []
