@@ -1,3 +1,6 @@
 
   keys: []
   segmentRef: some-other-seg
+
+  bad: [unclosed
+   : : :
