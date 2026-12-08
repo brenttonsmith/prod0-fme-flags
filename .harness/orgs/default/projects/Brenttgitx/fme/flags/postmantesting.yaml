@@ -5,6 +5,4 @@ fmeResource:
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
-  owners:
-  - type: user
-    id: IXq51FJCSBKEoY311UFUIw
+  owners: []
