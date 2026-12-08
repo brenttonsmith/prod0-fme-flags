@@ -1,6 +1,6 @@
 fmeResource:
   entityType: FEATURE_FLAG_DEFINITION
-  flagRef: some-other-flag
+  flagRef: PostmanTesting
   environment: Staging-Brentt-gitx
   status: active
   killed: false
