@@ -17,3 +17,4 @@ fmeResource:
     size: 83
   - treatment: "off"
     size: 17
+  flagSets: [no-such-flag-set-xyz]
