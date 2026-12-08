@@ -3,9 +3,7 @@ fmeResource:
   name: PostManGitxSegment
   description: gitx-g2u-20261208215303
   trafficType: user
-  tags:
-  - gitx-pm-b
-  - gitx-pm-a
+  tags: [gitx-pm-a, gitx-pm-b]
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
