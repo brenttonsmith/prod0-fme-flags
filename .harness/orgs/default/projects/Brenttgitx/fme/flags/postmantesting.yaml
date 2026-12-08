@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: inline-after-disable 1796747705082
+  description: desc 1796750466550
   trafficType: user
   rolloutStatus: External Beta
   tags: []
