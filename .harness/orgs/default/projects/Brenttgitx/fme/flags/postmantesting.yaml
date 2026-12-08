@@ -4,6 +4,7 @@ fmeResource:
   description: desc 1796760507476
   trafficType: user
   rolloutStatus: External Beta
-  tags:
-  - gitxtag18809
-  owners: []
+  tags: []
+  owners:
+  - type: user
+    id: IXq51FJCSBKEoY311UFUIw
