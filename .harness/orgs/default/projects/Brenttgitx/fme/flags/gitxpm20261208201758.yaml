@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: gitxpm20261208201758
+  tags: []
+  description: gitx-g2u-20261208201513
+  trafficType: no-such-traffic-type
+  rolloutStatus: External Beta
+  owners: []
