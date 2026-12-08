@@ -1,9 +1,6 @@
-fmeResource:
+notFmeResource:
   entityType: SEGMENT_DEFINITION
   segmentRef: some-other-seg
   environment: Staging-Brentt-gitx
   status: active
   keys: []
-
-  bad: [unclosed
-   : : :
