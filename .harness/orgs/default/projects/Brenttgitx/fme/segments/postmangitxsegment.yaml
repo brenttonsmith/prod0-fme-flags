@@ -4,9 +4,8 @@ fmeResource:
   description: gitx-seg-20261208201147
   trafficType: user
   tags:
-  - gitx-pm-a
   - gitx-pm-b
+  - gitx-pm-a
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
-    name: Brentt Smith prod0
