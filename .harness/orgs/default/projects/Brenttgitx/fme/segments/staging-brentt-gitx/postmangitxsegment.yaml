@@ -2,5 +2,5 @@ fmeResource:
   entityType: SEGMENT_DEFINITION
   segmentRef: PostManGitxSegment
   environment: Staging-Brentt-gitx
-  status: active
-  keys: [gitxpm-d1, gitxpm-d1, gitxpm-d2]
+  status: archived
+  keys: []
