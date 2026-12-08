@@ -1,0 +1,6 @@
+fmeResource:
+  entityType: SEGMENT_DEFINITION
+  segmentRef: BrenttsSegment-gitCreated
+  environment: Stg-gitx-pipeline-de
+  status: active
+  keys: ["bob", "octopus", "opossum", "mule", "ship of the desert"]

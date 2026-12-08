@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: SEGMENT
+  name: BrenttsSegment-gitCreated
+  description: "Create in git"
+  trafficType: user
+  tags:
+    - gitx-pm-b
+    - gitx-pm-a
