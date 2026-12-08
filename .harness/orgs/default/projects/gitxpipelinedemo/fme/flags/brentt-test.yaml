@@ -1,13 +1,12 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: brentt-test
-  description: An amazing description. Git round trip.
+  description: An amazing description. Change pushed from git.
   trafficType: user
   rolloutStatus: Internal Testing
   tags:
   - booltag
   - kitchensink
-  - newtag
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
