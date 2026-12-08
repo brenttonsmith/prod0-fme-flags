@@ -1,10 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: omit 1796765013304
+  description: clrown 1796765023035
   trafficType: user
   rolloutStatus: External Beta
   tags: []
-  owners:
-  - type: user
-    id: IXq51FJCSBKEoY311UFUIw
+  owners: []
