@@ -1,12 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: Initial Description
+  description: desc 1796747585134
   trafficType: user
   rolloutStatus: Pre-Production
-  tags:
-  - gitx-pm-a
-  - gitx-pm-b
-  owners:
-  - type: user
-    id: Mb74BC5HSgCex4oL0HCDpQ
+  tags: []
+  owners: []
