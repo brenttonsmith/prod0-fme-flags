@@ -4,5 +4,6 @@ fmeResource:
   description: This is a test for Gitx run via Postman
   trafficType: user
   rolloutStatus: External Beta
-  tags: []
+  tags:
+  - gitxtagprobe
   owners: []
