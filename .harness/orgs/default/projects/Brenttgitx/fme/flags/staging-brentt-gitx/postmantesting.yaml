@@ -1,0 +1,17 @@
+fmeResource:
+  entityType: FEATURE_FLAG_DEFINITION
+  flagRef: PostmanTesting
+  environment: Staging-Brentt-gitx
+  status: active
+  killed: false
+  impressionsDisabled: false
+  treatments:
+  - name: "on"
+    baseline: false
+    defaultTreatment: false
+  - name: "off"
+    baseline: false
+    defaultTreatment: true
+  defaultRule:
+  - treatment: "off"
+    size: 100
