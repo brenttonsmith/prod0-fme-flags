@@ -1,4 +1,5 @@
 fmeResource:
+  entityType: FEATURE_FLAG_DEFINITION
   flagRef: brentt-test
   environment: Stg-gitx-pipeline-de
   status: active
@@ -6,7 +7,7 @@ fmeResource:
   impressionsDisabled: false
   treatments:
   - name: "on"
-    description: on once more
+    description: "on"
     baseline: false
     defaultTreatment: false
   - name: "off"
