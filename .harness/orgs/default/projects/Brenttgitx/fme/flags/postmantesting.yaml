@@ -1,11 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: combo 1796764959024
+  description: desc 1796764949219
   trafficType: user
   rolloutStatus: External Beta
-  tags:
-  - combo24
-  owners:
-  - type: user
-    id: IXq51FJCSBKEoY311UFUIw
+  tags: []
+  owners: []
