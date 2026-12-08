@@ -1,9 +1,9 @@
-notFmeResource:
+fmeResource:
   entityType: FEATURE_FLAG_DEFINITION
   flagRef: some-other-flag
   environment: Staging-Brentt-gitx
   status: active
-  killed: false
+  killed: true
   impressionsDisabled: false
   treatments:
   - name: "on"
