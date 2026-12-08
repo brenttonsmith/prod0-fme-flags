@@ -3,4 +3,4 @@ fmeResource:
   segmentRef: some-other-seg
   environment: Staging-Brentt-gitx
   status: active
-  keys: [gitxpm-k9]
+  keys: []
