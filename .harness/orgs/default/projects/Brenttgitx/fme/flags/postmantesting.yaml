@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: PostmanTesting
+  description: gitx-g2u-20261208201513
+  trafficType: user
+  rolloutStatus: External Beta
+  tags: []
+  owners: []
