@@ -1,7 +1,7 @@
 fmeResource:
+  entityType: FEATURE_FLAG
   name: brentt-test
-  description: An amazing description. Is this making it into Git. It must be. Can
-    it make a round trip?
+  description: An amazing description. Git round trip.
   trafficType: user
   rolloutStatus: Internal Testing
   tags:
