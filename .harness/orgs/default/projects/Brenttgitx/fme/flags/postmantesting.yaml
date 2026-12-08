@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: desc 1796764949219
+  description: desc 1796764924157
   trafficType: user
   rolloutStatus: External Beta
   tags: []
