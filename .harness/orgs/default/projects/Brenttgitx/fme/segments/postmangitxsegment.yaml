@@ -2,7 +2,7 @@ fmeResource:
   entityType: SEGMENT
   name: renamed-in-git-20261208202511
   description: gitx-g2u-20261208202511
-  trafficType: account
+  trafficType: no-such-traffic-type
   tags:
   - gitx-pm-b
   - gitx-pm-a
