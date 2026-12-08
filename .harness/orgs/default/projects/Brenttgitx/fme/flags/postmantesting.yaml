@@ -5,6 +5,4 @@ fmeResource:
   trafficType: user
   rolloutStatus: External Beta
   tags: []
-  owners:
-  - type: user
-    id: IXq51FJCSBKEoY311UFUIw
+  owners: []
