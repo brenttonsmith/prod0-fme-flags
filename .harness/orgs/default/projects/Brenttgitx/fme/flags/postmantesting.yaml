@@ -3,6 +3,6 @@ fmeResource:
   name: renamed-in-git-20261208185628
   tags: []
   description: gitx-g2u-20261208185628
-  trafficType: account
+  trafficType: no-such-traffic-type
   rolloutStatus: External Beta
   owners: []
