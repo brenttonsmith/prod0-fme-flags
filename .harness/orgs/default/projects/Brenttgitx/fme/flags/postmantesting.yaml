@@ -4,5 +4,5 @@ fmeResource:
   tags: []
   description: gitx-g2u-20261208214210
   trafficType: user
-  rolloutStatus: Pre-Production
+  rolloutStatus: no-such-status-xyz
   owners: []
