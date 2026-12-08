@@ -1,9 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: desc 1796764924157
+  description: desc 1796764949219
   trafficType: user
   rolloutStatus: External Beta
-  tags:
-  - gitxtag31305
+  tags: []
   owners: []
