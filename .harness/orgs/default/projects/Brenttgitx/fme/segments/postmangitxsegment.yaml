@@ -1,4 +1,4 @@
-fmeResource:
+notFmeResource:
   entityType: SEGMENT
   name: renamed-in-git-20261208215351
   description: gitx-g2u-20261208215351
@@ -9,6 +9,3 @@ fmeResource:
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
-
-  bad: [unclosed
-   : : :
