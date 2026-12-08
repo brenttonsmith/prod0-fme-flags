@@ -13,5 +13,7 @@ fmeResource:
     baseline: false
     defaultTreatment: true
   defaultRule:
+  - treatment: "on"
+    size: 88
   - treatment: "off"
-    size: 100
+    size: 12
