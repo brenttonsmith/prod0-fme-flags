@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: conc-A 1796765942922
+  description: gitx-g2u-20261208214149
   trafficType: user
   rolloutStatus: External Beta
   tags: []
