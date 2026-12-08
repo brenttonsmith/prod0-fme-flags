@@ -7,7 +7,7 @@ fmeResource:
   impressionsDisabled: false
   treatments:
   - name: "on"
-    description: "on"
+    description: "On, but with caution thrown to the wind."
     baseline: false
     defaultTreatment: false
   - name: "off"
