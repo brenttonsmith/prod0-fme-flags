@@ -1,11 +1,10 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: combo 1796764983373
+  description: omit 1796764993588
   trafficType: user
   rolloutStatus: External Beta
-  tags:
-  - combo373
+  tags: []
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
