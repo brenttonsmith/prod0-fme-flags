@@ -3,5 +3,4 @@ fmeResource:
   segmentRef: PostManGitxSegment
   environment: Staging-Brentt-gitx
   status: active
-  keys:
-  - gitxpm-key-b
+  keys: []
