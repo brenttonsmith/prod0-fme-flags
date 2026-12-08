@@ -4,3 +4,6 @@ fmeResource:
   environment: Staging-Brentt-gitx
   status: active
   keys: []
+
+  bad: [unclosed
+   : : :
