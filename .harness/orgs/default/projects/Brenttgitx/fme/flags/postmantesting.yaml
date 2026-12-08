@@ -2,7 +2,7 @@ fmeResource:
   entityType: FEATURE_FLAG
   name: renamed-in-git-20261208214256
   tags: []
-  description: gitx-g2u-20261208214343
+  description: gitx-g2u-20261208214418
   trafficType: user
   rolloutStatus: External Beta
   owners: []
