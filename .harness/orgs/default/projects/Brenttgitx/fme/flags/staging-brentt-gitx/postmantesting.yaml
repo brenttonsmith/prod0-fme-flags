@@ -4,7 +4,7 @@ fmeResource:
   environment: Staging-Brentt-gitx
   status: active
   killed: false
-  impressionsDisabled: true
+  impressionsDisabled: false
   treatments:
   - name: "on"
     baseline: false
