@@ -3,7 +3,7 @@ fmeResource:
   flagRef: PostmanTesting
   environment: Staging-Brentt-gitx
   status: active
-  killed: true
+  killed: false
   impressionsDisabled: false
   treatments:
   - name: "on"
