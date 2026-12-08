@@ -1,4 +1,4 @@
-fmeResource:
+notFmeResource:
   entityType: FEATURE_FLAG_DEFINITION
   flagRef: some-other-flag
   environment: Staging-Brentt-gitx
@@ -17,6 +17,3 @@ fmeResource:
     size: 9
   - treatment: "off"
     size: 91
-
-  bad: [unclosed
-   : : :
