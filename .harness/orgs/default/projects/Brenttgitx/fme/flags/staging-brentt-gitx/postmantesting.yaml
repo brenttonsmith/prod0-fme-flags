@@ -2,8 +2,8 @@ fmeResource:
   entityType: FEATURE_FLAG_DEFINITION
   flagRef: PostmanTesting
   environment: Staging-Brentt-gitx
-  status: not-a-status
-  killed: false
+  status: active
+  killed: true
   impressionsDisabled: false
   treatments:
   - name: "on"
