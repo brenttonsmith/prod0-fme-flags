@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostmanTesting
-  description: This is a test for Gitx run via Postman
+  description: desc 1796755413263
   trafficType: user
   rolloutStatus: External Beta
   tags: []
