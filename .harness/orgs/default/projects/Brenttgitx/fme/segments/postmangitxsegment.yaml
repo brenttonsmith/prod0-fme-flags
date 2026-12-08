@@ -1,7 +1,7 @@
 fmeResource:
   entityType: SEGMENT
   name: PostManGitxSegment
-  description: gitx-seg-20261208201147
+  description: pr 20261208201203
   trafficType: user
   tags:
   - gitx-pm-a
@@ -9,4 +9,3 @@ fmeResource:
   owners:
   - type: user
     id: IXq51FJCSBKEoY311UFUIw
-    name: Brentt Smith prod0
