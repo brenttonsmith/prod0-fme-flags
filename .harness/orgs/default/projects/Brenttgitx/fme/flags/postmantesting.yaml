@@ -4,8 +4,5 @@ fmeResource:
   description: combo 1796765875947
   trafficType: user
   rolloutStatus: External Beta
-  tags:
-  - combo947
-  owners:
-  - type: user
-    id: IXq51FJCSBKEoY311UFUIw
+  tags: []
+  owners: []
